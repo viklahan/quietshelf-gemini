@@ -1,0 +1,8 @@
+{
+  "name": "Quiet Shelf",
+  "description": "A quiet publishing studio for writers: format manuscripts into themed EPUBs, craft grounded back-cover blurbs, scout narrative scripts, build promo shot lists with thumbnail and narration studios, and map your story's cast.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

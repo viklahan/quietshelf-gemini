@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F4F1EA;
+    color: #181614;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #F4F1EA;
+    background-image: radial-gradient(rgba(24, 22, 20, 0.03) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Tactile fine-press utilities */
+.cloth-book {
+  box-shadow:
+    inset 10px 0 18px -8px rgba(0, 0, 0, 0.28),
+    inset -2px 0 4px rgba(255, 255, 255, 0.08),
+    0 12px 24px -10px rgba(24, 22, 20, 0.28);
+}
+
+.cloth-book:hover {
+  box-shadow:
+    inset 10px 0 18px -8px rgba(0, 0, 0, 0.28),
+    inset -2px 0 4px rgba(255, 255, 255, 0.1),
+    0 20px 30px -12px rgba(24, 22, 20, 0.38);
+}
+
+.shelf-ledge {
+  background: linear-gradient(180deg, #5A422D 0%, #3F2D1E 55%, #2B1E14 100%);
+  box-shadow: 0 10px 24px -8px rgba(24, 22, 20, 0.35);
+}
+
+.book-dropcap::first-letter {
+  font-family: var(--font-display);
+  float: left;
+  font-size: 3.3em;
+  line-height: 0.78;
+  padding-right: 0.14em;
+  padding-top: 0.05em;
+  font-weight: 600;
+}
+
+.small-caps-lead {
+  font-variant-caps: small-caps;
+  letter-spacing: 0.08em;
+}
